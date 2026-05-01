@@ -1,0 +1,6 @@
+{
+  "name": "Miniature Battle Royale",
+  "description": "2D top-down battle royale game against AI bots with a shrinking safe zone.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
